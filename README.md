@@ -10,12 +10,6 @@ visual — a "blob" that reacts to sound, driven by audio analysis (e.g. CHOPs
 reacting to frequency/amplitude) to animate the blob's movement and shape in
 real time.
 
-## Files
-
-```
-.
-├── ramo_de_flor.toe   # Main TouchDesigner project file
-└── README.md
 ```
 
 ## Requirements
